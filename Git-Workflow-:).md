@@ -22,7 +22,7 @@ git pull origin master
 
 git merge master
 
-6. Resolve any conflicts...
+6. Resolve any conflicts & add/commit those changes
 
 
 7. Make a pull request on github! 
