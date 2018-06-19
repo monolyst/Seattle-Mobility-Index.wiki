@@ -21,11 +21,11 @@ Label & assign them!
 
 `git push -u origin <branch>`
 
-4. Pull the latest master
+4. (While still on your branch!!) Pull the latest master
 
 `git pull origin master`
 
-5. (While still on your branch!!) Merge the changes from master
+5. (While still on your branch!!) Merge the changes from master, if any
 
 `git merge master`
 
