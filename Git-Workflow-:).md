@@ -1,28 +1,34 @@
-Git workflow!
+# Git workflow!
+
+## Triage
+
+Get together as a group & examine unlabeled issues. 
+Label & assign them!
+
+## Adding your own features
 
 1. Make your branch
 
-git checkout -b <branch>
+`git checkout -b <branch>`
 
 2. make and commit changes
 
-git add <newfile>
+`git add <newfile>`
 
-git commit -m "blah blah"
+`git commit -m "blah blah"`
 
-3. Push your branch to the upstream
+3. Push your branch to the remote
 
-git push -u origin <branch>
+`git push -u origin <branch>`
 
 4. Pull the latest master
 
-git pull origin master
+`git pull origin master`
 
 5. (While still on your branch!!) Merge the changes from master
 
-git merge master
+`git merge master`
 
 6. Resolve any conflicts & add/commit those changes
-
 
 7. Make a pull request on github! 
