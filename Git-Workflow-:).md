@@ -32,3 +32,19 @@ Label & assign them!
 6. Resolve any conflicts & add/commit those changes
 
 7. Make a pull request on github! 
+
+## Discarding changes that you've made
+
+If you want to restore the master version of a file.
+
+1. If you HAVE NOT committed the changes:
+
+`git checkout origin/master -- <file>`
+
+2. If you HAVE committed the changes:
+   Undo the commit: 
+`git reset HEAD~`
+
+Then restore the master version.
+
+`git checkout master -- <file>`
