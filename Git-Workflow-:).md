@@ -42,6 +42,7 @@ If you want to restore the master version of a file.
 `git checkout origin/master -- <file>`
 
 2. If you HAVE committed the changes:
+
    Undo the commit: 
 `git reset HEAD~`
 
