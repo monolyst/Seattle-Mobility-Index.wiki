@@ -35,7 +35,7 @@ Label & assign them!
 
 ## Discarding changes that you've made
 
-If you want to restore the master version of a file.
+If you want to restore the a file to the version that is on master (the upstream one on GitHub).
 
 1. If you HAVE NOT committed the changes:
 
@@ -48,4 +48,4 @@ If you want to restore the master version of a file.
 
 Then restore the master version.
 
-`git checkout master -- <file>`
+`git checkout origin/master -- <file>`
