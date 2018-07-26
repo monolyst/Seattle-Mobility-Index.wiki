@@ -1,5 +1,6 @@
 [Home](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki)
-* Intro</br>[Getting Started](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Getting-Started)
+* Intro\
+[Getting Started](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Getting-Started)
 
 Features
 * Universal Geocoder
