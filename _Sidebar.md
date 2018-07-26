@@ -1,4 +1,4 @@
-[Home](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki)
+[Home](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki)\
 * Intro\
 [Getting Started](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Getting-Started)
 
