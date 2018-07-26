@@ -1,1 +1,1 @@
-Welcome to the Seattle-Mobility-Index wiki!
+Welcome to the Seattle Mobility Index Project, aka Seamo.
