@@ -10,4 +10,4 @@ Features
 * Reliability Calculator
 * [Personas](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Personas)
 
-Data
+[Data](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Data)
