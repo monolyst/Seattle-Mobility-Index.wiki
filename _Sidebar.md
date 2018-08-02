@@ -2,7 +2,7 @@
 
 [Getting Started](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Getting-Started)
 
-Features
+[Features](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Features)
 * Universal Geocoder
 * Basket of Destinations
 * [Affordability Calculator](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Features#affordability-index)
