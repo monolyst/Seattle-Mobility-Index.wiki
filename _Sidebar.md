@@ -5,7 +5,7 @@
 Features
 * Universal Geocoder
 * Basket of Destinations
-* [Affordability Calculator](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Affordability-Calculator)
+* [Affordability Calculator](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Features#affordability-index)
 * Mode Choice Caclculator
 * Reliability Calculator
 * [Personas](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Personas)
