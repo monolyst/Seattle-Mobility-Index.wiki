@@ -9,5 +9,6 @@ Features
 * [Affordability Calculator](https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Affordability-Calculator)
 * Mode Choice Caclculator
 * Reliability Calculator
+* [Personas] (https://github.com/UWSEDS/Seattle-Mobility-Index/wiki/Personas)
 
 Data
