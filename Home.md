@@ -10,5 +10,3 @@ The Seattle Mobility Index is a tool that aims to assist the Seattle Department 
 ## How can I use this?
 
 ## Who built this?
-
-
